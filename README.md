@@ -51,3 +51,9 @@ Type the number of an option and press Enter.
 8. **Exit:** closes the program. The chain is kept in memory only, so it is not saved.
 
 Tip: copy wallet addresses exactly as shown in the wallet list.
+
+
+
+## GitHub Repository
+
+[UniFoodChain - GitHub Repository](https://github.com/alolofi780070332-cyber/UniFoodChain)
